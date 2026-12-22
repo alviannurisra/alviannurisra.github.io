@@ -44,11 +44,20 @@
     <!-- CSS -->
     <link
         rel="stylesheet"
-        href="style.css?v=hero-motion-1"
+        href="style.css?v=professional-v2"
     >
+    <link rel="canonical" href="https://alviannurisra.github.io/">
+    <meta name="theme-color" content="#0b1220">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alvian Nur Isra | Software Developer">
+    <meta property="og:description" content="Portofolio pengembangan web, mobile, REST API, database dan analisis sistem ERP.">
+    <meta property="og:url" content="https://alviannurisra.github.io/">
+    <meta property="og:image" content="https://alviannurisra.github.io/assets/images/project-eisms.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 
     <!-- =====================================================
          NAVBAR
@@ -67,7 +76,7 @@
 
             <nav
                 class="nav-menu"
-                id="navMenu"
+                id="navMenu" aria-label="Navigasi utama"
             >
 
                 <a
@@ -125,7 +134,7 @@
             <button
                 class="menu-toggle"
                 id="menuToggle"
-                aria-label="Open navigation menu"
+                type="button" aria-label="Buka menu navigasi" aria-controls="navMenu" aria-expanded="false"
             >
                 <span></span>
                 <span></span>
@@ -141,7 +150,7 @@
          HERO
          ===================================================== -->
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <section
             class="hero"
@@ -165,11 +174,19 @@
 
                     </div>
 
-                    <p class="hero-kicker">
-                        SOFTWARE DEVELOPER
-                    </p>
+                    <div class="hero-heading-meta">
+                        <p class="hero-kicker">
+                            SOFTWARE DEVELOPER
+                        </p>
+                        <button
+                            class="hero-motion-toggle"
+                            type="button"
+                            aria-controls="heroTitle"
+                            hidden
+                        >Jeda animasi</button>
+                    </div>
 
-                    <h1 class="hero-title">
+                    <h1 class="hero-title" id="heroTitle" aria-label="Building modern, reliable and meaningful digital solutions.">
                         <span class="hero-title-word">Building</span>
                         <span class="hero-title-word hero-title-accent">modern,</span>
                         <span class="hero-title-word">reliable</span>
@@ -182,7 +199,7 @@
                     <p class="hero-description">
     Saya Alvian Nur Isra, seorang Software Developer
     dengan latar belakang Rekayasa Perangkat Lunak
-    dan pengalaman magang sebagai ERP System Analyst.
+    dan pengalaman magang di bidang ERP System Analysis serta Data Analysis.
     Berfokus pada pengembangan aplikasi web dan mobile,
     integrasi API, database, serta solusi teknologi
     yang mendukung kebutuhan bisnis.
@@ -196,7 +213,7 @@
                         >
                             Explore My Projects
 
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                         <a
@@ -214,36 +231,35 @@
                         >
                             Download CV
 
-                            <i class="fa-solid fa-download"></i>
+                            <i class="fa-solid fa-download" aria-hidden="true"></i>
                         </a>
 
                     </div>
 
-                    
+
 <div class="career-highlights" id="career-highlights">
 
     <div class="career-highlight">
-        <i class="fa-solid fa-layer-group"></i>
+        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
         <strong>03</strong>
         <span>Portfolio Projects</span>
     </div>
 
     <div class="career-highlight">
-        <i class="fa-solid fa-code"></i>
+        <i class="fa-solid fa-code" aria-hidden="true"></i>
         <strong>Web &amp; Mobile</strong>
         <span>Application Development</span>
     </div>
 
     <div class="career-highlight">
-        <i class="fa-solid fa-database"></i>
+        <i class="fa-solid fa-database" aria-hidden="true"></i>
         <strong>API &amp; Database</strong>
         <span>System Integration</span>
     </div>
 
     <div class="career-highlight">
-        <i class="fa-solid fa-briefcase"></i>
-        <strong>ERP</strong>
-        <span>Internship Experience</span>
+        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+        <strong>02</strong><span>Internship Experiences</span>
     </div>
 
 </div>
@@ -283,7 +299,7 @@
                         <div class="profile-photo">
 
                             <img
-                                src="assets/images/profile.jpg"
+                                src="assets/images/profile.jpg" fetchpriority="high" decoding="async"
                                 alt="Alvian Nur Isra"
                             >
 
@@ -312,7 +328,7 @@
                                 </span>
 
                                 <strong>
-                                    Web, Backend &amp; Mobile
+                                    Full-Stack &amp; Mobile Development
                                 </strong>
 
                             </div>
@@ -385,7 +401,7 @@
                 <div class="section-title reveal">
 
                     <span>
-                        01 — ABOUT
+                        01 &mdash; ABOUT
                     </span>
 
                     <h2>
@@ -465,7 +481,7 @@
                             </span>
 
                             <strong>
-                                Web, Backend &amp; Mobile
+                                Full-Stack &amp; Mobile Development
                             </strong>
 
                         </div>
@@ -495,79 +511,172 @@
              SKILLS
              ===================================================== -->
 
-        
+
+
 <section class="section experience-section" id="experience">
 
     <div class="container">
 
-        <div class="section-title">
-            <span>PROFESSIONAL EXPERIENCE</span>
+        <div class="section-title reveal">
+
+            <span>02 &mdash; EXPERIENCE</span>
+
             <h2>
                 Learning through
                 <em>real experience.</em>
             </h2>
+
         </div>
 
-        <article class="career-experience-card">
+        <div class="career-experience-grid">
 
-            <div class="career-experience-icon">
-                <i class="fa-solid fa-briefcase"></i>
-            </div>
+            <!-- ERP SYSTEM ANALYST -->
 
-            <div class="career-experience-content">
+            <article class="career-experience-card reveal">
 
-                <span class="career-experience-badge">
-                    INTERNSHIP
-                </span>
-
-                <h3>ERP System Analyst Intern</h3>
-
-                <p class="career-company">
-                    PT Energasindo Heksa Karya
-                </p>
-
-                <p class="career-period">
-                    September - Desember 2025
-                </p>
-
-                <ul>
-                    <li>
-                        Mempelajari proses bisnis Sales to Cash
-                        melalui dokumentasi.
-                    </li>
-
-                    <li>
-                        Menganalisis proses Sales to Cash dan
-                        E-Billing pada aplikasi NAV.
-                    </li>
-
-                    <li>
-                        Menyusun laporan hasil pembelajaran
-                        dan analisis sistem.
-                    </li>
-                </ul>
-
-                <div class="career-experience-tags">
-                    <span>ERP</span>
-                    <span>System Analysis</span>
-                    <span>Business Process</span>
-                    <span>Sales to Cash</span>
-                    <span>E-Billing</span>
+                <div class="career-experience-icon">
+                    <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
                 </div>
 
-            </div>
+                <div class="career-experience-content">
 
-        </article>
+                    <span class="career-experience-badge">
+                        INTERNSHIP
+                    </span>
+
+                    <h3>ERP System Analyst Intern</h3>
+
+                    <p class="career-company">
+                        PT Energasindo Heksa Karya
+                    </p>
+
+                    <div class="career-experience-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            Jakarta, Indonesia
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                            September - Desember 2025
+                        </span>
+
+                    </div>
+
+                    <ul>
+
+                        <li>
+                            Memahami proses Sales to Cash melalui
+                            dokumentasi.
+                        </li>
+
+                        <li>
+                            Menganalisis proses Sales to Cash dan
+                            E-Billing pada aplikasi NAV secara langsung.
+                        </li>
+
+                        <li>
+                            Menyusun laporan hasil analisis sistem.
+                        </li>
+
+                    </ul>
+
+                    <div class="career-experience-tags">
+
+                        <span>ERP</span>
+                        <span>System Analysis</span>
+                        <span>Microsoft Dynamics NAV</span>
+                        <span>Business Process</span>
+                        <span>Sales to Cash</span>
+                        <span>E-Billing</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- DATA ANALYST -->
+
+            <article class="career-experience-card reveal">
+
+                <div class="career-experience-icon">
+                    <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
+                </div>
+
+                <div class="career-experience-content">
+
+                    <span class="career-experience-badge">
+                        INTERNSHIP
+                    </span>
+
+                    <h3>Data Analyst Intern</h3>
+
+                    <p class="career-company">
+                        Badan Pendapatan Daerah (Bappenda)
+                    </p>
+
+                    <div class="career-experience-meta">
+
+                        <span>
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            Bogor, Indonesia
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                            Januari - Maret 2020
+                        </span>
+
+                    </div>
+
+                    <ul>
+
+                        <li>
+                            Membantu penyusunan laporan keuangan
+                            bulanan dan tahunan.
+                        </li>
+
+                        <li>
+                            Mengelola sistem digitalisasi data keuangan
+                            untuk efisiensi pencatatan laporan keuangan.
+                        </li>
+
+                        <li>
+                            Memastikan transaksi keuangan tercatat
+                            dan terdokumentasi dengan benar.
+                        </li>
+
+                    </ul>
+
+                    <div class="career-experience-tags">
+
+                        <span>Data Analysis</span>
+                        <span>Financial Reporting</span>
+                        <span>Data Management</span>
+                        <span>Digitalization</span>
+                        <span>Documentation</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
 
     </div>
 
 </section>
+
 <section class="section skills-section" id="skills">
 
     <div class="container">
 
         <div class="portfolio-skills-heading">
-            <span>TECHNICAL SKILLS</span>
+            <span>03 &mdash; SKILLS</span>
             <h2>Skills &amp; Technologies</h2>
             <p>
                 Technologies and engineering practices explored and
@@ -578,7 +687,7 @@
         <div class="professional-skills-grid">
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-code"></i>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
                 <h3>Frontend Development</h3>
                 <div class="professional-skill-tags">
                     <span>HTML5</span>
@@ -591,7 +700,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-server"></i>
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
                 <h3>Backend Development</h3>
                 <div class="professional-skill-tags">
                     <span>PHP</span>
@@ -603,7 +712,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-mobile-screen"></i>
+                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
                 <h3>Mobile Development</h3>
                 <div class="professional-skill-tags">
                     <span>React Native</span>
@@ -614,7 +723,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-database"></i>
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
                 <h3>Database &amp; Caching</h3>
                 <div class="professional-skill-tags">
                     <span>MySQL</span>
@@ -629,7 +738,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-shield-halved"></i>
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
                 <h3>Authentication &amp; Security</h3>
                 <div class="professional-skill-tags">
                     <span>Keycloak</span>
@@ -643,7 +752,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-diagram-project"></i>
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
                 <h3>Software Engineering</h3>
                 <div class="professional-skill-tags">
                     <span>Service Architecture</span>
@@ -657,7 +766,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-vial"></i>
+                <i class="fa-solid fa-vial" aria-hidden="true"></i>
                 <h3>Testing &amp; Quality Assurance</h3>
                 <div class="professional-skill-tags">
                     <span>PHPUnit</span>
@@ -671,7 +780,7 @@
             </article>
 
             <article class="professional-skill-card">
-                <i class="fa-solid fa-terminal"></i>
+                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
                 <h3>Infrastructure &amp; Tools</h3>
                 <div class="professional-skill-tags">
                     <span>Git</span>
@@ -709,7 +818,7 @@
                     <div>
 
                         <span>
-                            03 — PROJECTS
+                            04 &mdash; PROJECTS
                         </span>
 
                         <h2>
@@ -740,7 +849,7 @@
                             <img
                                 src="assets/images/project-1.jpg"
                                 alt="Sistem Pembayaran Listrik"
-                            >
+                             loading="lazy" decoding="async">
 
                             <span class="project-tag">
                                 WEB APPLICATION
@@ -805,32 +914,32 @@
                             <div class="feature-list">
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Authentication
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Customer Management
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Electricity Usage
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Payment Management
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Dashboard
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Responsive UI
                                 </span>
 
@@ -843,7 +952,7 @@
                             >
                                 Discuss Project
 
-                                <i class="fa-solid fa-arrow-right"></i>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                             </a>
 
                         </div>
@@ -860,7 +969,7 @@
                             <img
                                 src="assets/images/project-2.jpg"
                                 alt="Sale of Goods"
-                            >
+                             loading="lazy" decoding="async">
 
                             <span class="project-tag">
                                 SALES MANAGEMENT
@@ -929,32 +1038,32 @@
                             <div class="feature-list">
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Authentication
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Product CRUD
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Customer CRUD
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Stock Management
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Shopping Cart
                                 </span>
 
                                 <span>
-                                    <i class="fa-solid fa-check"></i>
+                                    <i class="fa-solid fa-check" aria-hidden="true"></i>
                                     Excel Export
                                 </span>
 
@@ -967,7 +1076,7 @@
                             >
                                 Discuss Project
 
-                                <i class="fa-solid fa-arrow-right"></i>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                             </a>
 
                         </div>
@@ -1009,7 +1118,7 @@
                                     </p>
                                     <div class="eisms-preview-tools">
     <span class="eisms-preview-badge">
-        <i class="fa-solid fa-desktop"></i>
+        <i class="fa-solid fa-desktop" aria-hidden="true"></i>
         WEB APPLICATION
     </span>
 
@@ -1017,7 +1126,7 @@
        target="_blank"
        rel="noopener"
        class="eisms-preview-button">
-        <i class="fa-solid fa-expand"></i>
+        <i class="fa-solid fa-expand" aria-hidden="true"></i>
         Perbesar Tampilan
     </a>
 </div>
@@ -1053,14 +1162,14 @@
                                     </p>
                                     <div class="eisms-preview-tools">
     <span class="eisms-preview-badge">
-        <i class="fa-solid fa-mobile-screen"></i>
+        <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
         UI PREVIEW
     </span>
 
     <button type="button"
             class="eisms-preview-button"
-            onclick="this.closest('figure').querySelector('a.eisms-preview-mobile').click()">
-        <i class="fa-solid fa-expand"></i>
+            data-mobile-preview>
+        <i class="fa-solid fa-expand" aria-hidden="true"></i>
         Perbesar Tampilan
     </button>
 </div>
@@ -1074,7 +1183,7 @@
                         <div class="project-body">
 
 <div class="career-featured-badge">
-    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
     FEATURED PROJECT
 </div>
 
@@ -1160,35 +1269,55 @@
                                 </span>
 
                             <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Single Sign-On Authentication
 </span>
 
 <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Redis Caching
 </span>
 
 <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Golang Reporting Service
 </span>
 
 <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Database Transactions
 </span>
 
 <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Audit Logging
 </span>
 
 <span>
-    <i class="fa-solid fa-check"></i>
+    <i class="fa-solid fa-check" aria-hidden="true"></i>
     Idempotency Protection
 </span></div>
 
+                            <details class="engineering-case">
+  <summary>Explore EISMS — Technical Case Study</summary>
+  <div class="case-content">
+    <p class="case-eyebrow">PROJECT CASE STUDY</p>
+    <h4>Inventory &amp; sales in one system</h4>
+    <p>Tujuan proyek: mengintegrasikan pencatatan stok antar-gudang, pembelian dan penjualan agar transaksi lebih mudah ditelusuri.</p>
+    <dl class="case-facts"><div><dt>Role</dt><dd>Full Stack Developer — proyek portofolio</dd></div><div><dt>Platform</dt><dd>Web &amp; Android</dd></div><div><dt>Architecture</dt><dd>REST API &amp; reporting service</dd></div><div><dt>Status</dt><dd>Pengembangan dan pengujian lokal</dd></div></dl>
+    <h4>System architecture</h4>
+    <div class="architecture" aria-label="Diagram konseptual arsitektur EISMS">
+      <div class="architecture-row"><span>Svelte Web</span><span>React Native / Expo</span></div>
+      <div class="architecture-arrow" aria-hidden="true">↕ REST API</div>
+      <div class="architecture-core">Laravel API · Business Logic · RBAC</div>
+      <div class="architecture-arrow" aria-hidden="true">↕ Integrasi layanan</div>
+      <div class="architecture-row"><span>MariaDB<br><small>Data</small></span><span>Redis<br><small>Cache</small></span><span>Keycloak<br><small>Identity / SSO</small></span><span>Go<br><small>Reporting</small></span></div>
+    </div>
+    <p class="case-note">Diagram konseptual, bukan topologi deployment. Preview mobile merupakan representasi UI, bukan aplikasi publik.</p>
+    <h4>Engineering approach</h4>
+    <ul><li>Validasi API dan RBAC untuk membatasi akses berdasarkan peran.</li><li>Transaksi database, riwayat pergerakan stok dan audit log untuk mendukung konsistensi serta keterlacakan.</li><li>Redis untuk caching dan Go untuk layanan reporting.</li><li>Pengujian API, autentikasi dan integrasi menggunakan PHPUnit, Postman serta Playwright.</li></ul>
+  </div>
+</details>
                             <p class="project-status">
                                 Dalam pengembangan · Klien mobile tahap awal
                             </p>
@@ -1228,7 +1357,7 @@
                 <div class="section-title reveal">
 
                     <span>
-                        04 — EDUCATION
+                        05 &mdash; EDUCATION
                     </span>
 
                     <h2>
@@ -1264,7 +1393,7 @@
 
                     <div class="education-arrow">
 
-                        <i class="fa-solid fa-arrow-up-right"></i>
+                        <i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i>
 
                     </div>
 
@@ -1289,7 +1418,7 @@
                 <div class="section-title reveal">
 
                     <span>
-                        05 — CERTIFICATES
+                        06 &mdash; CERTIFICATES
                     </span>
 
                     <h2>
@@ -1334,7 +1463,7 @@
                             class="certificate-action"
                         >
                             View PDF
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                     </article>
@@ -1371,7 +1500,7 @@
                             class="certificate-action"
                         >
                             View PDF
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                     </article>
@@ -1397,7 +1526,7 @@
                 <div class="section-title reveal">
 
                     <span>
-                        06 — WEBINAR CERTIFICATES
+                        07 &mdash; WEBINAR CERTIFICATES
                     </span>
 
                     <h2>
@@ -1447,7 +1576,7 @@
                         >
                             View PDF
 
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                     </article>
@@ -1489,7 +1618,7 @@
                         >
                             View PDF
 
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                     </article>
@@ -1531,7 +1660,7 @@
                         >
                             View PDF
 
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                         </a>
 
                     </article>
@@ -1557,7 +1686,7 @@
                 <div class="contact-heading reveal">
 
                     <span>
-                        07 — CONTACT
+                        08 &mdash; CONTACT
                     </span>
 
                     <h2>
@@ -1586,7 +1715,7 @@
 
                         <div class="contact-icon">
 
-                            <i class="fa-regular fa-envelope"></i>
+                            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
 
                         </div>
 
@@ -1620,7 +1749,7 @@
 
                         <div class="contact-icon">
 
-                            <i class="fa-brands fa-whatsapp"></i>
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
 
                         </div>
 
@@ -1684,109 +1813,12 @@
 
 
     <!-- JavaScript -->
-    <script src="script.js"></script>
+
 
 
 <!-- EISMS PHONE LIGHTBOX -->
 
-<style>
-.eisms-phone-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    background: rgba(3, 7, 18, .94);
-    backdrop-filter: blur(12px);
-    padding: 24px;
-}
 
-.eisms-phone-modal.is-open {
-    display: flex;
-}
-
-.eisms-phone-device {
-    position: relative;
-    height: min(72vh, 680px);
-    max-width: 82vw;
-    padding: 9px;
-    background: #08090c;
-    border: 2px solid #64748b;
-    border-radius: 38px;
-    box-shadow:
-        0 0 0 3px #202630,
-        0 30px 80px rgba(0,0,0,.65);
-    box-sizing: border-box;
-}
-
-.eisms-phone-device img {
-    display: block;
-    height: 100%;
-    width: auto;
-    max-width: 100%;
-    object-fit: contain;
-    border-radius: 27px;
-    background: #fff;
-}
-
-.eisms-phone-camera {
-    position: absolute;
-    top: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 54px;
-    height: 15px;
-    background: #08090c;
-    border-radius: 20px;
-    z-index: 2;
-}
-
-.eisms-phone-device::before {
-    content: "";
-    position: absolute;
-    left: -5px;
-    top: 22%;
-    width: 3px;
-    height: 52px;
-    background: #64748b;
-    border-radius: 3px;
-}
-
-.eisms-phone-device::after {
-    content: "";
-    position: absolute;
-    right: -5px;
-    top: 30%;
-    width: 3px;
-    height: 42px;
-    background: #64748b;
-    border-radius: 3px;
-}
-
-.eisms-phone-close {
-    position: absolute;
-    top: 20px;
-    right: 24px;
-    width: 44px;
-    height: 44px;
-    border: 1px solid #475569;
-    border-radius: 50%;
-    background: #1e293b;
-    color: #fff;
-    font-size: 28px;
-    cursor: pointer;
-}
-
-.eisms-phone-caption {
-    position: absolute;
-    bottom: 3vh;
-    color: #cbd5e1;
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-align: center;
-}
-</style>
 
 <div id="eismsPhoneModal"
      class="eisms-phone-modal"
@@ -1802,7 +1834,7 @@
     <div class="eisms-phone-device">
         <span class="eisms-phone-camera"></span>
         <img src="assets/images/project-eisms-mobile.png"
-             alt="EISMS Mobile dalam frame smartphone">
+             alt="EISMS Mobile dalam frame smartphone" loading="lazy" decoding="async">
     </div>
 
     <div class="eisms-phone-caption">
@@ -1810,57 +1842,9 @@
     </div>
 </div>
 
-<script>
-(function () {
-    const modal = document.getElementById('eismsPhoneModal');
-    const closeButton = modal.querySelector('.eisms-phone-close');
-    let previousFocus;
-    let previousOverflow;
 
-    function openPreview(event) {
-        event.preventDefault();
 
-        previousFocus = event.currentTarget;
-        previousOverflow = document.body.style.overflow;
-
-        modal.classList.add('is-open');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-        closeButton.focus();
-    }
-
-    function closePreview() {
-        modal.classList.remove('is-open');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = previousOverflow || '';
-
-        if (previousFocus) previousFocus.focus();
-    }
-
-    document.querySelectorAll('a.eisms-preview-mobile')
-        .forEach(function (link) {
-            link.addEventListener('click', openPreview);
-        });
-
-    closeButton.addEventListener('click', closePreview);
-
-    modal.addEventListener('click', function (event) {
-        if (event.target === modal) closePreview();
-    });
-
-    document.addEventListener('keydown', function (event) {
-        if (!modal.classList.contains('is-open')) return;
-
-        if (event.key === 'Escape') closePreview();
-
-        if (event.key === 'Tab') {
-            event.preventDefault();
-            closeButton.focus();
-        }
-    });
-})();
-</script>
-
+<script src="script.js?v=professional-v2" defer></script>
 </body>
 
 </html>
