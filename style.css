@@ -3776,3 +3776,14 @@ img {
 }
 
 /* END FINAL LIGHTHOUSE OPTIMIZATION */
+
+/* FINAL ACCESSIBILITY FIX */
+
+.footer-container p,
+.footer-container p #currentYear {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* END FINAL ACCESSIBILITY FIX */
