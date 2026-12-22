@@ -3166,3 +3166,187 @@ button {
         padding: 20px;
     }
 }
+
+
+/* PROFESSIONAL CAREER BRANDING */
+
+.hero-content h1 {
+    font-size: clamp(36px, 4.8vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+    overflow-wrap: break-word;
+}
+
+.hero-description {
+    line-height: 1.8;
+}
+
+.career-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 26px 0;
+}
+
+.career-highlight {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 14px;
+    border: 1px solid rgba(148,163,184,.16);
+    border-radius: 8px;
+    background: rgba(148,163,184,.035);
+}
+
+.career-highlight i {
+    font-size: 15px;
+    color: #60a5fa;
+}
+
+.career-highlight strong {
+    color: #f1f5f9;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.career-highlight span {
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.experience-section {
+    scroll-margin-top: 90px;
+}
+
+.career-experience-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 30px;
+    padding: 30px;
+    border: 1px solid rgba(148,163,184,.18);
+    border-radius: 10px;
+    background: linear-gradient(
+        145deg,
+        #111824,
+        #0b0f16
+    );
+}
+
+.career-experience-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border-radius: 10px;
+    background: rgba(59,130,246,.12);
+    color: #60a5fa;
+    font-size: 23px;
+}
+
+.career-experience-content {
+    min-width: 0;
+}
+
+.career-experience-badge,
+.career-featured-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(96,165,250,.25);
+    border-radius: 5px;
+    background: rgba(59,130,246,.1);
+    color: #93c5fd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .8px;
+}
+
+.career-experience-content h3 {
+    margin-bottom: 10px;
+    color: #f1f5f9;
+    font-size: clamp(20px, 3vw, 26px);
+}
+
+.career-company {
+    color: #cbd5e1;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.career-period {
+    margin-top: 6px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.career-experience-content ul {
+    margin: 22px 0;
+    padding-left: 18px;
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.8;
+    list-style: disc;
+}
+
+.career-experience-content li {
+    margin-bottom: 8px;
+}
+
+.career-experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.career-experience-tags span {
+    padding: 7px 11px;
+    border: 1px solid rgba(148,163,184,.15);
+    border-radius: 5px;
+    color: #cbd5e1;
+    font-size: 11px;
+}
+
+.career-featured-badge {
+    background: rgba(59,130,246,.12);
+    color: #93c5fd;
+}
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: clamp(34px, 8vw, 52px);
+    }
+
+    .career-experience-card {
+        flex-direction: column;
+        padding: 22px;
+        gap: 18px;
+    }
+
+    .career-highlight {
+        padding: 12px;
+    }
+
+    .career-highlight strong {
+        font-size: 13px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .career-highlight,
+    .career-experience-card {
+        animation: none;
+        transition: none;
+    }
+
+}
