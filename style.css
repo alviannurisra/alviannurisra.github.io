@@ -3801,9 +3801,7 @@ img {
     overflow-wrap: anywhere;
 }
 
-.retail-experience-card {
-    grid-column: 1 / -1;
-}
+
 
 .education-card + .education-card {
     margin-top: 20px;
@@ -3834,10 +3832,186 @@ img {
         letter-spacing: 1px;
     }
 
-    .retail-experience-card {
-        grid-column: auto;
-    }
+
 
 }
 
 /* END CAREER PROFILE UPDATE */
+
+
+/* FINAL PORTFOLIO REFINEMENT */
+
+.career-experience-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.career-experience-card {
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.career-experience-content {
+    min-width: 0;
+}
+
+.career-experience-card h3 {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+
+    .career-experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .career-experience-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+/* END FINAL PORTFOLIO REFINEMENT */
+
+
+/* EXPERIENCE DESCRIPTION UPDATE */
+
+.career-experience-card .career-experience-description {
+    margin: 18px 0 22px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+    overflow-wrap: break-word;
+}
+
+/* END EXPERIENCE DESCRIPTION UPDATE */
+
+
+/* PREMIUM NAVBAR BRAND */
+
+.brand-typewriter {
+    display: inline-block;
+    position: relative;
+    width: 15ch;
+    font-family: inherit;
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: -0.6px;
+    white-space: nowrap;
+}
+
+.brand-typewriter .brand-name {
+    display: inline-block;
+    position: relative;
+    width: max-content;
+    padding-right: 4px;
+    color: #93c5fd;
+    background: linear-gradient(
+        100deg,
+        #60a5fa 0%,
+        #93c5fd 35%,
+        #a5b4fc 65%,
+        #c4b5fd 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    clip-path: inset(0 0 0 0);
+    animation: brandTyping 8s steps(15, end) 2;
+}
+
+.brand-typewriter .brand-name::after {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: 0.9em;
+    margin-left: 4px;
+    vertical-align: -0.05em;
+    background: #60a5fa;
+    animation: brandCursor 0.8s step-end 20;
+    opacity: 0;
+}
+
+@keyframes brandTyping {
+    0% {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    35%, 75% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    95% {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    100% {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@keyframes brandCursor {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-typewriter {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 380px) {
+    .brand-typewriter {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .brand-typewriter .brand-name {
+        animation: none;
+        clip-path: none;
+    }
+
+    .brand-typewriter .brand-name::after {
+        animation: none;
+        opacity: 0;
+    }
+}
+
+/* END PREMIUM NAVBAR BRAND */
+
+
+/* PREMIUM FOOTER BRAND */
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.footer-logo .brand-typewriter {
+    width: auto;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+@media (max-width: 768px) {
+    .footer-logo .brand-typewriter {
+        font-size: 19px;
+    }
+}
+
+/* END PREMIUM FOOTER BRAND */
