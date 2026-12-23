@@ -58,11 +58,11 @@ document.addEventListener("DOMContentLoaded", () => {
         let paused = reducedMotion.matches;
 
         function clearCursor() {
+            const cursor = heroTitle.querySelector(".is-typing");
 
-            characters.forEach((character) => {
-                character.classList.remove("is-typing");
-            });
-
+            if (cursor) {
+                cursor.classList.remove("is-typing");
+            }
         }
 
         function showFullTitle() {
@@ -352,13 +352,18 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
 
-    window.addEventListener(
-        "scroll",
-        updateNavigation,
-        {
-            passive: true
-        }
-    );
+    let navigationFrame = null;
+
+    window.addEventListener("scroll", () => {
+
+        if (navigationFrame !== null) return;
+
+        navigationFrame = window.requestAnimationFrame(() => {
+            updateNavigation();
+            navigationFrame = null;
+        });
+
+    }, { passive: true });
 
 
     updateNavigation();
@@ -460,7 +465,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
 (function () {
     const modal = document.getElementById('eismsPhoneModal');
+
+    if (!modal) return;
+
     const closeButton = modal.querySelector('.eisms-phone-close');
+
+    if (!closeButton) return;
     let previousFocus;
     let previousOverflow;
 

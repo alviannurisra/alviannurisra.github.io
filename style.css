@@ -3787,3 +3787,57 @@ img {
 }
 
 /* END FINAL ACCESSIBILITY FIX */
+
+/* CAREER PROFILE UPDATE */
+
+.hero-heading-meta {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero-kicker {
+    line-height: 1.7;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.retail-experience-card {
+    grid-column: 1 / -1;
+}
+
+.education-card + .education-card {
+    margin-top: 20px;
+}
+
+.education-gpa {
+    display: inline-flex;
+    margin-top: 14px;
+    padding: 10px 16px;
+    border: 1px solid #93b4e8;
+    border-radius: 6px;
+    background: #dbeafe;
+    color: #1e3a8a;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.profile-footer strong,
+.about-info strong {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+
+    .hero-kicker {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .retail-experience-card {
+        grid-column: auto;
+    }
+
+}
+
+/* END CAREER PROFILE UPDATE */
