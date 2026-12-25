@@ -117,8 +117,8 @@ Portfolio/
     │
     └── images/
         ├── profile.jpg
-        ├── project-1.jpg
-        ├── project-2.jpg
+        ├── project-1.webp
+        ├── project-2.webp
         ├── project-eisms.jpg
         └── project-eisms-mobile.png
 ```
